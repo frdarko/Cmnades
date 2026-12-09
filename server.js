@@ -46,25 +46,25 @@ function generateManifest(apiKey, lang = 'es-ES') {
       {
         id: 'tmdb_popular',
         type: 'movie',
-        name: `Cine: Populares (${nameSuffix})`,
+        name: `Populares (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       },
       {
         id: 'tmdb_top_rated',
         type: 'movie',
-        name: `Cine: Mejor Valoradas (${nameSuffix})`,
+        name: `Destacadas (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       },
       {
         id: 'tmdb_popular',
         type: 'series',
-        name: `Series: Populares (${nameSuffix})`,
+        name: `Populares (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       },
       {
         id: 'tmdb_top_rated',
         type: 'series',
-        name: `Series: Mejor Valoradas (${nameSuffix})`,
+        name: `Destacadas (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       }
     ] : [],
