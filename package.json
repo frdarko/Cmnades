@@ -1,5 +1,5 @@
 {
-  "name": "nuvio-cinemeta-es",
+  "name": "cinemeta-es",
   "version": "1.0.0",
   "description": "Spanish Cinemeta/TMDB Addon for Nuvio and Stremio",
   "main": "server.js",
