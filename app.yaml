@@ -1,7 +1,7 @@
-name: nuvio-cinemeta-es
+name: cinemeta-es
 region: nyc
 services:
-  - name: nuvio-cinemeta-es
+  - name: cinemeta-es
     environment_slug: nodejs
     instance_size_slug: apps-s-1vcpu-0.5gb
     instance_count: 1
