@@ -39,7 +39,7 @@ function generateManifest(apiKey, lang = 'es-ES') {
     version: '1.0.0',
     name: `Cinemeta en Español (${nameSuffix})`,
     description: 'Películas y Series con metadatos y catálogos en Español de TMDB.',
-    logo: 'https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=256&h=256&fit=crop',
+    logo: 'https://raw.githubusercontent.com/frdarko/Cmnades/main/assets/logo.png',
     resources: isConfigured ? ['catalog', 'meta'] : [],
     types: ['movie', 'series'],
     catalogs: isConfigured ? [
