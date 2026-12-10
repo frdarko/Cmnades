@@ -49,16 +49,16 @@ function generateManifest(apiKey, lang = 'es-ES') {
         name: `Populares (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       },
+            {
+        id: 'tmdb_popular',
+        type: 'series',
+        name: `Populares (${nameSuffix})`,
+        extra: [{ name: 'skip' }]
+      },
       {
         id: 'tmdb_top_rated',
         type: 'movie',
         name: `Destacadas (${nameSuffix})`,
-        extra: [{ name: 'skip' }]
-      },
-      {
-        id: 'tmdb_popular',
-        type: 'series',
-        name: `Populares (${nameSuffix})`,
         extra: [{ name: 'skip' }]
       },
       {
